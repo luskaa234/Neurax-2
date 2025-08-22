@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Neurax Design System - Purple Theme */
+
+@layer base {
+  :root {
+    /* Core Purple Palette */
+    --primary: 271 91% 65%;
+    --primary-foreground: 0 0% 98%;
+    --primary-light: 271 81% 75%;
+    --primary-dark: 271 91% 55%;
+    
+    /* Background System */
+    --background: 0 0% 100%;
+    --background-secondary: 271 20% 98%;
+    --background-accent: 271 30% 96%;
+    --foreground: 271 15% 15%;
+    
+    /* Card System */
+    --card: 0 0% 100%;
+    --card-foreground: 271 15% 15%;
+    --card-border: 271 30% 90%;
+    
+    /* Interactive Elements */
+    --secondary: 271 30% 94%;
+    --secondary-foreground: 271 15% 20%;
+    --accent: 271 50% 92%;
+    --accent-foreground: 271 15% 15%;
+    
+    /* Muted Elements */
+    --muted: 271 20% 95%;
+    --muted-foreground: 271 10% 45%;
+    
+    /* Form Elements */
+    --input: 271 30% 92%;
+    --border: 271 30% 88%;
+    --ring: 271 91% 65%;
+    
+    /* Status Colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 98%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(271 91% 65%), hsl(271 91% 55%));
+    --gradient-secondary: linear-gradient(135deg, hsl(271 30% 96%), hsl(271 20% 98%));
+    --gradient-hero: linear-gradient(135deg, hsl(271 91% 65%) 0%, hsl(271 81% 75%) 50%, hsl(271 91% 55%) 100%);
+    
+    /* Shadows */
+    --shadow-sm: 0 2px 4px hsl(271 20% 20% / 0.1);
+    --shadow-md: 0 4px 12px hsl(271 30% 30% / 0.15);
+    --shadow-lg: 0 8px 30px hsl(271 40% 40% / 0.2);
+    --shadow-purple: 0 8px 30px hsl(271 91% 65% / 0.3);
+    
+    /* Animations */
+    --transition-base: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    --radius: 0.75rem;
+
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 271 15% 15%;
+  }
+
+  .dark {
+    --background: 271 20% 8%;
+    --background-secondary: 271 25% 10%;
+    --background-accent: 271 30% 12%;
+    --foreground: 271 20% 95%;
+    
+    --card: 271 25% 10%;
+    --card-foreground: 271 20% 95%;
+    --card-border: 271 30% 20%;
+    
+    --primary: 271 91% 70%;
+    --primary-foreground: 271 20% 8%;
+    
+    --secondary: 271 30% 15%;
+    --secondary-foreground: 271 20% 90%;
+    
+    --muted: 271 25% 12%;
+    --muted-foreground: 271 15% 60%;
+    
+    --accent: 271 40% 18%;
+    --accent-foreground: 271 20% 90%;
+    
+    --border: 271 30% 18%;
+    --input: 271 30% 15%;
+    --ring: 271 91% 70%;
+
+    --popover: 271 25% 10%;
+    --popover-foreground: 271 20% 95%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
